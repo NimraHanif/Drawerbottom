@@ -13,7 +13,7 @@ export default function DrawerNavigator() {
     <Drawer.Navigator
       screenOptions={{
         // Custom drawer colors — active vs inactive states
-        drawerActiveTintColor: '#2ecc71',
+        drawerActiveTintColor: '#2bd973',
         drawerInactiveTintColor: '#555',
         drawerActiveBackgroundColor: '#eafaf1',
         drawerStyle: {
